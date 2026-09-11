@@ -43,4 +43,4 @@ For security vulnerabilities, please use the project’s designated private secu
 
 ---
 
-**CleraOS — Your OS, everywhere.**
+**CleraOS: Your OS, everywhere.**
